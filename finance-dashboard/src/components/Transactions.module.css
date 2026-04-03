@@ -1,0 +1,153 @@
+.wrap {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.toolbar {
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  flex-wrap: wrap;
+  background: #fafafa;
+}
+
+.search {
+  flex: 1;
+  min-width: 160px;
+  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: #111827;
+  outline: none;
+  font-family: inherit;
+}
+
+.search:focus { border-color: #1D9E75; }
+
+.filter {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: #374151;
+  cursor: pointer;
+  font-family: inherit;
+  outline: none;
+}
+
+.filter:focus { border-color: #1D9E75; }
+
+.addBtn {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #1D9E75;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.addBtn:hover { background: #0F6E56; }
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.th {
+  padding: 10px 16px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: #f9fafb;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.th:hover { color: #374151; }
+
+.sortArrow {
+  opacity: 0.5;
+  font-size: 10px;
+}
+
+.row:hover td { background: #f9fafb; }
+
+.td {
+  padding: 12px 16px;
+  border-top: 1px solid #f3f4f6;
+  color: #111827;
+  vertical-align: middle;
+}
+
+.pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.empty {
+  text-align: center;
+  padding: 48px;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.editBtn {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  background: none;
+  color: #6b7280;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.editBtn:hover { background: #f3f4f6; color: #111827; }
+
+.deleteBtn {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #fee2e2;
+  background: none;
+  color: #D85A30;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.deleteBtn:hover { background: #fee2e2; }
+
+.footer {
+  padding: 10px 16px;
+  font-size: 12px;
+  color: #9ca3af;
+  border-top: 1px solid #f3f4f6;
+  background: #fafafa;
+}
